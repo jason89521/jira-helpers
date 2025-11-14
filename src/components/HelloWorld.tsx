@@ -1,7 +1,7 @@
-import { useState } from 'react'
+import { useState } from 'react';
 
 export default function HelloWorld(props: { msg: string }) {
-  const [count, setCount] = useState(0)
+  const [count, setCount] = useState(0);
 
   return (
     <>
@@ -31,5 +31,5 @@ export default function HelloWorld(props: { msg: string }) {
         Click on the Vite, React and CRXJS logos to learn more
       </p>
     </>
-  )
+  );
 }

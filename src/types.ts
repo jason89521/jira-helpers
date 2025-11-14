@@ -1,5 +1,5 @@
 export interface JiraQuery {
-  name: string
-  type: 'assignee' | 'quickFilter'
-  value: string
+  name: string;
+  type: 'assignee' | 'quickFilter';
+  value: string;
 }
