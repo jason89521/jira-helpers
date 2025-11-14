@@ -86,7 +86,7 @@ async function switchToTargetValue({ name, type, value }: JiraQuery) {
     );
 
     for (const node of allOptionNodes) {
-      if (node.textContent.includes(name)) {
+      if (node.textContent?.includes(name)) {
         const optionNode = node.closest('[id^="react-select-"][id*="-option-"]');
         if (optionNode instanceof HTMLElement) {
           optionNode.click();
