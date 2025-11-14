@@ -13,6 +13,11 @@ createRoot(container).render(
 );
 
 document.addEventListener('keydown', async (e) => {
+  const url = new URL(window.location.href);
+  if (!url.href.startsWith('https://taxigo-tw.atlassian.net/jira/software/c/projects/LT/boards')) {
+    return;
+  }
+
   if (!['ArrowLeft', 'ArrowRight'].includes(e.key)) {
     return;
   }
