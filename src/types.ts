@@ -1,5 +1,5 @@
-export type JiraQuery = {
-  name: string;
-  type: 'assignee' | 'quickFilter';
-  value: string;
-};
+export interface JiraQuery {
+  name: string
+  type: 'assignee' | 'quickFilter'
+  value: string
+}

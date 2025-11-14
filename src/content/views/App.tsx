@@ -1,10 +1,10 @@
-import Logo from '@/assets/crx.svg';
-import { useState } from 'react';
-import './App.css';
+import { useState } from 'react'
+import Logo from '@/assets/crx.svg'
+import './App.css'
 
 function App() {
-  const [show, setShow] = useState(false);
-  const toggle = () => setShow(!show);
+  const [show, setShow] = useState(false)
+  const toggle = () => setShow(!show)
 
   return (
     <div className="popup-container" style={{ display: 'none' }}>
@@ -13,11 +13,11 @@ function App() {
           <h1>HELLO CRXJS</h1>
         </div>
       )}
-      <button className="toggle-button" onClick={toggle}>
+      <button type="button" className="toggle-button" onClick={toggle}>
         <img src={Logo} alt="CRXJS logo" className="button-icon" />
       </button>
     </div>
-  );
+  )
 }
 
-export default App;
+export default App
