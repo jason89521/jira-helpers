@@ -1,14 +1,8 @@
-# React + Vite + CRXJS
+# Jira Helpers
 
-This template helps you quickly start developing Chrome extensions with React, TypeScript and Vite. It includes the CRXJS Vite plugin for seamless Chrome extension development.
+Jira board's helpers.
 
-## Features
-
-- React with TypeScript
-- TypeScript support
-- Vite build tool
-- CRXJS Vite plugin integration
-- Chrome extension manifest configuration
+Big credits for [@Light](https://github.com/LightLai813)
 
 ## Quick Start
 
